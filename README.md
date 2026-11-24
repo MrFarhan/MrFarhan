@@ -83,11 +83,11 @@ I'm building and deploying fullstack hybrid apps. Here's a glimpse of my recent 
 ### 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [Pushed .env to GitHub? Check how to remove It from history properly](https://www.youtube.com/watch?v=HxW0z_8IZXQ)
 - [React Native Network Debugging: Uncover API Secrets in Android Studio](https://www.youtube.com/watch?v=cxx3uAwTCHQ)
 - [Generate web page / Games with AI with live preview | Free](https://www.youtube.com/watch?v=Pn6sOKzfXT0)
 - [Leetcode 27. |  Javascript Problems Solving |  Remove Element](https://www.youtube.com/watch?v=OlsY_CzH1Cw)
 - [Custom Debounce - Javascript | React  #javascript #coding](https://www.youtube.com/shorts/SBjknu8WyZM)
-- [React useState hook is called conditionally - #javascript #reactjs #coding](https://www.youtube.com/shorts/BSEnm4-1mgg)
 <!-- YOUTUBE:END -->
 
 ---
